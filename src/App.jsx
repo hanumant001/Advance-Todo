@@ -44,6 +44,8 @@ function App() {
     localStorage.setItem('savedTodolist', JSON.stringify(todoList))
   }, [todoList])
   return (
+    <div className='mainContainer'>
+    <h2>Todo List App</h2>
     <div className="todo-container">
       <div className="todo-input">
         <input
@@ -89,7 +91,7 @@ function App() {
         ))}
       </ul>
     </div>
-
+</div>
   )
 }
 
